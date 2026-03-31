@@ -1,0 +1,88 @@
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+/* MAIN TITLE */
+.hero h1 {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+/* NAME GRADIENT */
+.hero h1 span {
+    background: linear-gradient(270deg,#F13E93, #d3a8b9);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* TYPING TEXT */
+.typing {
+    font-size: 28px;
+    color: #15ffd4;
+    min-height: 35px;
+}
+
+/* DESCRIPTION */
+.hero p {
+    width: 50%;
+    font-size: 20px;
+    color: #ccc;
+    line-height: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* CONTACT BUTTON */
+.hero-connect {
+    padding: 14px 30px;
+    border-radius: 30px;
+    background: linear-gradient(264deg,#F13E93, #d3a8b9);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* RESUME BUTTON */
+.hero-resume {
+    padding: 14px 30px;
+    border-radius: 30px;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECTS */
+.hero-connect:hover {
+    transform: scale(1.05);
+}
+
+.hero-resume:hover {
+    border-color: #15ff15;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        width: 90%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+}

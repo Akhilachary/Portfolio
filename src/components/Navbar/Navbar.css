@@ -1,0 +1,72 @@
+/* MAIN NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+    /* Glass effect 🔥 */
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+}
+
+/* MENU */
+.nav-menu {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+/* LINKS */
+.nav-menu li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* UNDERLINE ANIMATION 🔥 */
+.nav-menu li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #DF8908, #B415FF);
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.nav-menu li a:hover::after {
+    width: 100%;
+}
+
+.nav-menu li a:hover {
+    color: #B415FF;
+}
+
+/* CONNECT BUTTON */
+.nav-connect {
+    padding: 12px 28px;
+    border-radius: 30px;
+    background: linear-gradient(264deg, #3ef168, #aca8d3);
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav-connect:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #d2c586;
+}
+
+/* ACTIVE CLICK EFFECT */
+.nav-connect:active {
+    transform: scale(0.95);
+}
